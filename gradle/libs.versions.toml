@@ -14,7 +14,7 @@ ktlint = "1.8.0"
 kover = "0.9.11"
 
 # AndroidX / Compose
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 activityCompose = "1.13.0"
 coreKtx = "1.19.1"
 lifecycle = "2.11.1"
